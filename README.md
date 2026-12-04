@@ -13,7 +13,7 @@ Currently, we integrate with:
 
 🚨 **_This repository is related to the Backend used by the web and android versions_** 🚨
 
-🌐 **Frontend App in Production:** [**https://consulta-arpeggio.vercel.app/**](https://consulta-arpeggio.vercel.app/)  
+🌐 **Frontend App in Production:** [**https://consulta-arpeggio.vercel.app/**](https://web-arpeggio.vercel.app/)  
 📦 **Frontend Repository:** [**https://github.com/fabramattos/Arpeggio_Frontend**](https://github.com/fabramattos/Arpeggio_Frontend)
 
 
