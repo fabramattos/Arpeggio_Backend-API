@@ -12,7 +12,7 @@ No momento, conectamos com:
 
 🚨 **_Este repositório é relativo ao Backend utilizado pelas versões web e android_** 🚨
 
-🌐 **Aplicação Frontend em Produção:** [**https://consulta-arpeggio.vercel.app/**](https://consulta-arpeggio.vercel.app/)  
+🌐 **Aplicação Frontend em Produção:** [**https://consulta-arpeggio.vercel.app/**](https://web-arpeggio.vercel.app/)  
 📦 **Repositório do Frontend:** [**https://github.com/fabramattos/Arpeggio_Frontend**](https://github.com/fabramattos/Arpeggio_Frontend)
 
 ## 🚧 Status do projeto 🚧
